@@ -1,0 +1,60 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 49px 100px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+
+}
+.links{
+    display: flex;
+    gap: 80px;
+}
+section{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 1px 80px;
+}
+h1{
+font-weight: 400;
+font-size: 63px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+strong{
+    background: linear-gradient(90deg, #9500FF 49.84%, #CC00FF 100%);
+padding: 30px 10px;
+border-radius: 100px;
+color: white;
+}
+p{
+font-weight: 400;
+font-size: 29px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+button{
+    padding: 20px 40px;
+    border: 5px solid #9500FF;
+    border-radius: 59px;
+font-weight: 700;
+font-style: Bold;
+font-size: 57px;
+line-height: 100%;
+letter-spacing: 0%;
+background: none;
+color: #9500FF;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1px 260px;
+}
